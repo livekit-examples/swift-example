@@ -161,6 +161,11 @@ struct ConnectView: View {
         #if os(macOS)
         .frame(minWidth: 500, minHeight: 500)
         #endif
+        .task(id: [roomCtx.url, roomCtx.token]) {
+            guard !roomCtx.url.isEmpty, !roomCtx.token.isEmpty else { return }
+            do { try await Task.sleep(for: .milliseconds(500)) } catch { return }
+            try? await room.prepareConnection(url: roomCtx.url, token: roomCtx.token)
+        }
         .alert(isPresented: $roomCtx.shouldShowDisconnectReason) {
             Alert(title: Text("Disconnected"),
                   message: Text("Reason: " + String(describing: roomCtx.latestError)))
