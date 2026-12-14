@@ -163,7 +163,6 @@ struct ConnectView: View {
         #endif
         .task(id: [roomCtx.url, roomCtx.token]) {
             guard !roomCtx.url.isEmpty, !roomCtx.token.isEmpty else { return }
-            do { try await Task.sleep(for: .milliseconds(500)) } catch { return }
             try? await room.prepareConnection(url: roomCtx.url, token: roomCtx.token)
         }
         .alert(isPresented: $roomCtx.shouldShowDisconnectReason) {
