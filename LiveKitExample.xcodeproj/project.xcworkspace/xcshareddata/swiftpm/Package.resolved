@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/livekit/client-sdk-swift",
       "state" : {
-        "revision" : "d65a16d15a40b97007aed4fbf9f962ec806343ce",
-        "version" : "2.20.0"
+        "revision" : "d7fa66c27009e15b04ccec7807fbd928a2e473ff",
+        "version" : "2.21.0"
       }
     },
     {
@@ -51,8 +51,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/livekit/webrtc-xcframework.git",
       "state" : {
-        "revision" : "b34647c69f8f048d5ed1df3ddcb478f346621653",
-        "version" : "150.7871.8"
+        "revision" : "0aeab84526aa1ab982ecf67378a3b4ef967b8fbe",
+        "version" : "150.7871.10"
       }
     }
   ],
